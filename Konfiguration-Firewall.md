@@ -68,7 +68,7 @@ US5:
       `nameif DMZ`\
       `security-level 50`\
       `exit`\
-      `interface eth0/2`
+      `interface eth0/2`\
       `switchport access vlan 3`\
       `exit`
       `object network ServerDMZ`\
