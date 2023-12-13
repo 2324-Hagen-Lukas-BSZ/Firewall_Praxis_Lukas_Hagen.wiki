@@ -30,7 +30,7 @@ US2:
       `ip address <IP-Addresse> <Subnetzmakse>`\
       `nameif OUTSIDE`\
       `security-level 0`\
-      `exit`\
+      `exit`
 
 US3:
    1. Um die Default route zu konfigurieren, bitte den folgenden Befehl eingben:\
@@ -47,10 +47,12 @@ US3:
       `policy-map icmp_allow`\
       `class icmp_class`\
       `inspect icmp`\
-      `exit`\
+      `exit`
+
 US4:
+
    1. Um die ASA als DHCP zu nutzne, das folgende konfiguriert:\
-      `dhcpd address 192.168.1.10-192.168.1.41 INSIDE´\
+      `dhcpd address 192.168.1.10-192.168.1.41 INSIDE`\
       `dhcpd dns 192.168.1.1 interface INSIDE`\
       `dhcpd enable INSIDE`
    2. Für die AAA mit der Localen DB folgendes eingeben:\
@@ -63,14 +65,14 @@ US4:
 US5:
    1. Um die DMZ einzurichten:\
       `interface vlan 3`\
-      `ip address <Ip-Addresse> <Subnetmaske>`\`
+      `ip address <Ip-Addresse> <Subnetmaske>`\
       `no forward interface Vlan1`\
       `nameif DMZ`\
       `security-level 50`\
       `exit`\
       `interface eth0/2`\
       `switchport access vlan 3`\
-      `exit`
+      `exit`\
       `object network ServerDMZ`\
       `host 192.168.2.3`\
       `nat (DMZ,outside) static 209.165.200.227`\
